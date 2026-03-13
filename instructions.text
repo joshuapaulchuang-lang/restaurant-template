@@ -1,0 +1,41 @@
+Restaurant Template - Instructions
+
+Thank you for purchasing this template! Follow these steps to customize your website:
+
+1. Open Files:
+   - Open 'index.html' in a code editor (Notepad++, VS Code, etc.)
+   - Open 'sstyle.css' to edit colors, fonts, and styling.
+
+2. Editing Text:
+   - Change the restaurant name in the header:
+       <h1>Restaurant Name here</h1>
+   - Update welcome text:
+       <p>Welcome to our delicious food</p>
+   - Update About Us section:
+       <p>Description here and interior</p>
+   - Update Menu section:
+       <h2>Menu</h2> and <h3>Best Sellers</h3>
+       Replace menu item descriptions as needed.
+   - Update Contact section:
+       <p>Email: example@gmail.com</p>
+       <p>Phone: 0923-142-2413</p>
+       <p>Location: Enter your location</p>
+
+3. Replacing Images:
+   - Images are located in the 'images' folder.
+   - Replace placeholder images with your own images.
+   - Keep the same file names or update the 'src' in index.html.
+
+4. Changing Colors and Fonts:
+   - Open 'sstyle.css'
+   - Change colors by editing 'background-color' or 'color' properties.
+   - Change fonts by editing 'font-family' properties.
+
+5. Viewing Your Website:
+   - Open 'index.html' in your browser (Chrome, Edge, etc.) to preview changes.
+
+6. Tips:
+   - Keep backups before making major changes.
+   - Test your website on different devices for responsiveness.
+
+Enjoy your new restaurant website templat
